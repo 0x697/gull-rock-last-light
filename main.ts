@@ -1,3 +1,10 @@
+// The Last Light of Gull Rock — entrypoint for best-point-and-click-game-20261206-2000.
+// Wren, apprentice keeper of Gull Rock lighthouse, relights a dark lamp before the
+// Merryweather reaches the rocks: game/ holds the painted lamp room, the logbook
+// puzzle (oil, then flint, then the crank), Soot the cat who remembers what you did,
+// and a ship meter counting down the sea. screenshots/ holds four staged renders of
+// the game's own code. This program copies game/ and screenshots/ beside it to
+// /output and writes /output/dossier.json with the vendored make.fun library.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
